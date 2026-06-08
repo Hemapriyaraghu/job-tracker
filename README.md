@@ -1,16 +1,24 @@
-# React + Vite
+# Job Application Tracker 💼
+A modern job application tracking app built with React + Tailwind CSS.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Live Demo
+[Click here to view](https://job-tracker-webapplication.netlify.app/)
 
-Currently, two official plugins are available:
+## Features
+- ✅ Add job applications (Company, Role, Date, Status)
+- ✅ Delete applications
+- ✅ Auto-updating stats cards (Total, Interviews, Offers, Rejected)
+- ⏰ Automatic follow-up reminders based on days since applied
+- 💾 Data persists using localStorage
+- 📱 Mobile responsive
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+- React.js
+- Tailwind CSS
+- Vite
+- localStorage
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Future Plans
+- 🔜 Connect to FastAPI + Python backend
+- 🔜 Real email reminders
+- 🔜 User authentication
